@@ -9,12 +9,12 @@ Jetpack Compose UI replacement for QQ (`com.tencent.mobileqq`, NT architecture).
 - 本修改版（VHAqq，包名 `io.github.vahuaer.vahqq`）由 **VAHua** 基于 HaperWu/ModernQQ 修改 — https://github.com/VAHua/VHAqq
 - 许可证：GPL-3.0
 
-当前版本：0.9.7（versionCode 23）。
+当前版本：0.9.8（versionCode 24）。
 
 主要修复与修改：
 - 修复模块自建通知与 QQ/HMS 推送重复、通知图标异常（统一交给 QQ 原生推送）
 - 相册选图可调用 QQ 自带图片编辑器；相机临时照片/视频自动删除
-- 聊天图片查看器支持完整历史图片左右滑动与九宫格列表；超长图放大清晰度优化
+- 聊天图片/视频查看器支持完整历史媒体左右滑动与九宫格列表（含视频，视频可点击播放）；超长图放大清晰度优化
 - 语音改为应用内录音 + QQ 风格「按住说话，松开发送」
 - 修复系统返回退出 QQ 与返回过渡动画；移除「进入原生 QQ 页面」入口
 - 修复入群 JSON 灰条显示「[系统消息]」与 QQ 邮箱提醒卡片打不开
