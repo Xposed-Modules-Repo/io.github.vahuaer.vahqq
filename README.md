@@ -9,7 +9,7 @@ Jetpack Compose UI replacement for QQ (`com.tencent.mobileqq`, NT architecture).
 - 本修改版（VHAqq，包名 `io.github.vahuaer.vahqq`）由 **VAHua** 基于 HaperWu/ModernQQ 修改 — https://github.com/VAHua/VHAqq
 - 许可证：GPL-3.0
 
-当前版本：0.9.10（versionCode 26）。
+当前版本：0.9.11（versionCode 27）。
 
 主要修复与修改：
 - 修复模块自建通知与 QQ/HMS 推送重复、通知图标异常（统一交给 QQ 原生推送）
@@ -18,6 +18,8 @@ Jetpack Compose UI replacement for QQ (`com.tencent.mobileqq`, NT architecture).
 - 语音改为应用内录音 + QQ 风格语音输入栏（麦克风按钮切换「按住 说话」，松开发送，取消丢弃）
 - 按住说话浮层改为 QQ 同款：顶部动态波形气泡 + 底部「取消 / 滑到这里 转文字 / 松开 发送」，按下/跨区/松手带震动反馈；滑到「转文字」调用 QQ 内核 `translatePtt2Text` 转文字发送并撤回原语音（失败保留语音）
 - 直接点击聊天视频改为进入图片/视频混合查看器并定位到该视频页，可左右滑动切换相邻图片/视频
+- 修复图片查看器（左右滑动 / 查看所有图片）退出后仍持续跑流量：历史扫描不批量触发内核/头像/卡片/表情/语音/视频等下载，退出立即取消分页等待并断开车图 HTTP 原图下载；仅当前页按需拉原图、滑走即取消
+- 按住说话浮层视觉升级：渐变蒙层、渐变气泡 + 呼吸光晕 + 动态波形 + 录音计时条，悬浮胶囊按钮带弹性放大与配色过渡动画
 - 修复系统返回退出 QQ 与返回过渡动画；移除「进入原生 QQ 页面」入口
 - 修复入群 JSON 灰条显示「[系统消息]」与 QQ 邮箱提醒卡片打不开
 - 重绘应用图标：紫蓝渐变 + 白色聊天气泡 + VH 字母
